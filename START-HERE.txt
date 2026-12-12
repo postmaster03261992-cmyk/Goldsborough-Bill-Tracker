@@ -1,0 +1,7 @@
+GOLDSBOROUGH HOUSEHOLD BILL TRACKER — PERSONAL EDITION
+1. Create a new PUBLIC GitHub repository named Goldsborough-Bill-Tracker.
+2. Upload the extracted files to the repository root and commit.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Open the published link on your phone. iPhone: Safari > Share > Add to Home Screen. Android: Chrome > menu > Add to Home screen or Install app.
+
+No Firebase, account, or paid services required. The website code is public. Records are stored in local browser storage, not the repository. This app does not encrypt records or provide a login; protect your device and avoid shared browsers. Other pages under the same GitHub Pages origin can potentially access browser storage. Export private backups periodically; do not upload backups or real bill information to GitHub. Offline use requires a successful initial online load.
